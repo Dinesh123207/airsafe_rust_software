@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="airsafe_rust_software — Project Banner" />
+</p>
+
 # AIRSAFE v3 — Rust, PostgreSQL, Next.js & On-Chain Verification
 
 ## Detailed Summary
